@@ -1,0 +1,26 @@
+## Local calibration
+
+::: columns
+::: {.column width="50%"}
+![](images/package/single_observation_calibration.png){fig-alt="A published AGB curve calibrated with one observation." fig-align="center"}
+
+::: {.figure-caption}
+**One observation** – a shrinkage-based level anchor, not a locally learned trajectory.
+:::
+:::
+
+::: {.column width="50%"}
+![](images/package/multiple_observation_calibration.png){fig-alt="A published AGB curve calibrated with five observations." fig-align="center"}
+
+::: {.figure-caption}
+**Several observations** – more evidence for the local level while the age-dependent shape remains fixed.
+:::
+:::
+:::
+
+
+::: notes
+Calibration alters magnitude, not growth shape. A single point informs a cautious BLUP
+adjustment. Several points provide stronger evidence. Neither case estimates a new
+temporal response.
+:::

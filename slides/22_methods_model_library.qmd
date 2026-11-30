@@ -1,0 +1,16 @@
+## Model library overview
+
+- Forest attribute: AGB, total volume
+
+- Species-specific or multi-species (Generic  →  Conifer / Broadleaf  →  Species)
+
+- Spatial representation: Tile, Ecozone → Ecoprovince → Ecoregion → Ecodistrict
+
+- Model formulation: National, Regional
+
+- Uncertainty
+
+::: notes
+Two response variables; different levels of biological specificity; tiles plus the
+nested ecological hierarchy; national and regional formulations.
+:::

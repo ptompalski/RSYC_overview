@@ -1,0 +1,8 @@
+## Local calibration
+
+<video data-autoplay loop muted playsinline src="images/local-calibration/RSYC_curveAssign_4trajectories_AGB_vs_AGB_RSYC_maps_with_trajectories_animation.mp4" style="display:block; margin:0 auto; width:100%; max-height:720px; object-fit:contain;"></video>
+
+::: notes
+Curves are assigned to each pixel/segment and calibrated with the annual AGB
+observations, producing temporally consistent AGB trajectories.
+:::

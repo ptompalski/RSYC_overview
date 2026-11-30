@@ -105,39 +105,11 @@
     "text": "References\n\n\nFortin, Mathieu, and Jean-François Lavoie. 2022. “Reconciling Individual-Based Forest Growth Models with Landscape-Level Studies Through a Meta-Modelling Approach.” Canadian Journal of Forest Research, April. https://doi.org/10.1139/cjfr-2022-0002.\n\n\nHermosilla, Txomin, Alex Bastyr, Nicholas C Coops, Joanne C White, and Michael A Wulder. 2022. “Mapping the Presence and Distribution of Tree Species in Canada’s Forested Ecosystems.” Remote Sensing of Environment 282 (December): 113276. https://doi.org/10.1016/j.rse.2022.113276.\n\n\nMaltman, James C., Txomin Hermosilla, Michael A. Wulder, Nicholas C. Coops, and Joanne C. White. 2023. “Estimating and Mapping Forest Age Across Canada’s Forested Ecosystems.” Remote Sensing of Environment 290 (May): 113529. https://doi.org/10.1016/j.rse.2023.113529.\n\n\nMatasci, Giona, Txomin Hermosilla, Michael A. Wulder, Joanne C. White, Nicholas C. Coops, Geordie W. Hobart, and Harold S. J. Zald. 2018. “Large-Area Mapping of Canadian Boreal Forest Cover, Height, Biomass and Other Structural Attributes Using Landsat Composites and Lidar Plots.” Remote Sensing of Environment 209 (May): 90–106. https://doi.org/10.1016/j.rse.2017.12.020.\n\n\n\n\n\nTompalski et al. | Remote Sensing-based Yield Curves | piotr.tompalski@nrcan-rncan.gc.ca"
   },
   {
-    "objectID": "short.html#yield-curves-growth-simulators",
-    "href": "short.html#yield-curves-growth-simulators",
-    "title": "index",
-    "section": "Yield curves & growth simulators",
-    "text": "Yield curves & growth simulators\n\n\n\nfunction of age & species\nproject forest attributes into the future"
-  },
-  {
     "objectID": "short.html#questions",
     "href": "short.html#questions",
-    "title": "index",
+    "title": "Remote Sensing-based Yield Curves (RSYC) for Canada’s Forested Ecozones",
     "section": "Questions?",
-    "text": "Questions?\n\n\nPublications (open access):\nTompalski, P., Hermosilla, T., Baral, S.K., Wulder, M.A., White, J.C. 2025. National remote sensing-derived aboveground biomass yield curves for Canada. Forestry: An International Journal Of Forest Research. doi.org/10.1093/forestry/cpaf067\nTompalski, P., Wulder, M.A., White, J.C., Hermosilla, T., Riofrío, J., Kurz, W.A., 2024. Developing aboveground biomass yield curves for dominant boreal tree species from time series remote sensing data. Forest Ecology and Management 561, 121894. doi.org/10.1016/j.foreco.2024.121894\nR package: https://ptompalski.github.io/RSYC\nThis presentation: https://ptompalski.github.io/RSYC_overview/\n\n\n\n\nRemote Sensing-based Yield Curves | piotr.tompalski@nrcan-rncan.gc.ca"
-  },
-  {
-    "objectID": "short.html#references",
-    "href": "short.html#references",
-    "title": "index",
-    "section": "References",
-    "text": "References\n\n\n\n\n\n\nRemote Sensing-based Yield Curves | piotr.tompalski@nrcan-rncan.gc.ca"
-  },
-  {
-    "objectID": "short.html#approach",
-    "href": "short.html#approach",
-    "title": "index",
-    "section": "Approach",
-    "text": "Approach"
-  },
-  {
-    "objectID": "short.html#next-steps",
-    "href": "short.html#next-steps",
-    "title": "index",
-    "section": "Next steps",
-    "text": "Next steps\n\nCharacterize uncertainty associated with yield curves\nGenerate curves for different spatial units of interest (e.g., ecodistricts, ecoregions)\nDevelop curves for additional attributes (e.g. volume)\nDevelop curves using outputs of ensemble models (i.e., multiple AGB inputs)"
+    "text": "Questions?\n\n\nPublications (open access):\nTompalski, P., Hermosilla, T., Baral, S.K., Wulder, M.A., White, J.C. 2025. National remote sensing-derived aboveground biomass yield curves for Canada. Forestry: An International Journal Of Forest Research. doi.org/10.1093/forestry/cpaf067\nTompalski, P., Wulder, M.A., White, J.C., Hermosilla, T., Riofrío, J., Kurz, W.A., 2024. Developing aboveground biomass yield curves for dominant boreal tree species from time series remote sensing data. Forest Ecology and Management 561, 121894. doi.org/10.1016/j.foreco.2024.121894\nIn review:\nTompalski, P., Hermosilla, T., Baral, S., White, J.C., Wulder, M.A., Riofrio, J., 2026. Reconciling remote sensing observations and forest growth dynamics to derive spatially explicit and temporally consistent annual aboveground biomass trajectories for Canada’s forests. Submitted to Forest Ecology and Management on 2026-10-01.\nR package: https://ptompalski.github.io/RSYC\nThis presentation: https://ptompalski.github.io/RSYC_overview/"
   },
   {
     "objectID": "index.html#yield-curves-growth-simulators-1",
@@ -369,5 +341,61 @@
     "title": "Remote Sensing-based Yield Curves (RSYC) for Canada’s Forested Ecozones",
     "section": "National vs regional models",
     "text": "National vs regional models\n\n\nNational\n\nOne model fitted across Canada\nShared curve shape (\\(\\beta_2, \\beta_3, \\beta_4\\)); strata adjust the asymptote only\n\n\n\n\nRegional\n\nSeparate model fitted within each region\nRegion-specific curve shape\nCaptures local patterns but has limited coverage\n\n\n\n\nNational models pool all data across Canada: the curve shape is shared and each stratum only shifts the asymptote through random effects, which gives stable curves even for data-poor strata. Regional models are fitted independently within each region, so the shape of the curve can differ between regions, at the cost of smaller sample sizes. The examples show that the two fits can diverge (left) or be nearly identical (right). The package prediction functions use the national curves; regional fits are kept in the catalogue for comparison."
+  },
+  {
+    "objectID": "short.html#existing-models---limitations",
+    "href": "short.html#existing-models---limitations",
+    "title": "Remote Sensing-based Yield Curves (RSYC) for Canada’s Forested Ecozones",
+    "section": "Existing models - limitations",
+    "text": "Existing models - limitations\n\nthere are over 100 Mha of forest for which we have no yield curves. And while we do not need to report on those forests, it is of great scientific interest to also quantify the C balance of those forests, as is the plan for the next generation system.  The curves developed in this project will enable national-scale coverage, inculding unmanaged forests\n\n\n\n\nspatial extent (e.g. single jurisdiction)\ndeveloped for the most common species only\ndeveloped for managed forests\noften based on a limited number of samples"
+  },
+  {
+    "objectID": "short.html#aim-remote-sensing-based-yield-curves-rsyc",
+    "href": "short.html#aim-remote-sensing-based-yield-curves-rsyc",
+    "title": "Remote Sensing-based Yield Curves (RSYC) for Canada’s Forested Ecozones",
+    "section": "Aim: Remote Sensing-based Yield Curves (RSYC)",
+    "text": "Aim: Remote Sensing-based Yield Curves (RSYC)\n\nNational coverage (all treed pixels)\nSpecies-specific (not only most common tree species)\nConsistent methodology\nLocally representative\nFine level of spatial detail\nDesigned to work with RS data"
+  },
+  {
+    "objectID": "short.html#model-library-overview",
+    "href": "short.html#model-library-overview",
+    "title": "Remote Sensing-based Yield Curves (RSYC) for Canada’s Forested Ecozones",
+    "section": "Model library overview",
+    "text": "Model library overview\n\nForest attribute: AGB, total volume\nSpecies-specific or multi-species (Generic → Conifer / Broadleaf → Species)\nSpatial representation: Tile, Ecozone → Ecoprovince → Ecoregion → Ecodistrict\nModel formulation: National, Regional\nUncertainty\n\n\nTwo response variables; different levels of biological specificity; tiles plus the nested ecological hierarchy; national and regional formulations."
+  },
+  {
+    "objectID": "short.html#spatial-units-eco-stratification",
+    "href": "short.html#spatial-units-eco-stratification",
+    "title": "Remote Sensing-based Yield Curves (RSYC) for Canada’s Forested Ecozones",
+    "section": "Spatial units: eco-stratification",
+    "text": "Spatial units: eco-stratification\n\n\nExample for black spruce and total volume, illustrating how the hierarchy works. From the ecozone level (e.g., Boreal Plains) down to ecoprovince (Boreal Foothills), ecoregion (Western Alberta Upland) and the individual ecodistricts. Curves become increasingly spatially specific, and separate more at finer levels. More detailed does not automatically mean better."
+  },
+  {
+    "objectID": "short.html#validation---overall-performance",
+    "href": "short.html#validation---overall-performance",
+    "title": "Remote Sensing-based Yield Curves (RSYC) for Canada’s Forested Ecozones",
+    "section": "Validation - overall performance",
+    "text": "Validation - overall performance\n\n\n\n\n\n\n\n\n\n\n\n\nAGB\nVolume\n\n\n\n\nMedian R²\n0.63\n0.62\n\n\nMedian RMSE\n37.1 Mg ha⁻¹\n67.6 m³ ha⁻¹\n\n\nMedian bias\n−12.2 Mg ha⁻¹\n−10.7 m³ ha⁻¹\n\n\n\n\nBest species-specific models: subalpine fir, eastern white-cedar, and trembling aspen; black spruce\nWeakest models yellow birch, Sitka spruce, and tamarack\n\n\n\nMedian R² 0.63 (AGB) and 0.62 (volume). Median RMSE ~37 Mg/ha and ~68 m³/ha. Bias modest and negative for both. Substantial variation among species."
+  },
+  {
+    "objectID": "short.html#local-calibration",
+    "href": "short.html#local-calibration",
+    "title": "Remote Sensing-based Yield Curves (RSYC) for Canada’s Forested Ecozones",
+    "section": "Local calibration",
+    "text": "Local calibration\n\n\n\n\n\n\n\n\nOne observation – a shrinkage-based level anchor, not a locally learned trajectory.\n\n\n\n\n\n\n\n\nSeveral observations – more evidence for the local level while the age-dependent shape remains fixed.\n\n\n\nCalibration alters magnitude, not growth shape. A single point informs a cautious BLUP adjustment. Several points provide stronger evidence. Neither case estimates a new temporal response."
+  },
+  {
+    "objectID": "short.html#local-calibration-1",
+    "href": "short.html#local-calibration-1",
+    "title": "Remote Sensing-based Yield Curves (RSYC) for Canada’s Forested Ecozones",
+    "section": "Local calibration",
+    "text": "Local calibration\n\n\n\nCurves are assigned to each pixel/segment and calibrated with the annual AGB observations, producing temporally consistent AGB trajectories."
+  },
+  {
+    "objectID": "short.html#rsyc-r-package",
+    "href": "short.html#rsyc-r-package",
+    "title": "Remote Sensing-based Yield Curves (RSYC) for Canada’s Forested Ecozones",
+    "section": "RSYC R package",
+    "text": "RSYC R package\n\n\n\nDistributes the full RSYC model catalogue (AGB & volume; tiles & ecological strata)\nConsistent interface – same call for any species, attribute and spatial level\nDiscover which models are available, predict by age, calibrate with local observations\nBuild curve datasets joined to spatial boundaries (GeoPackage export)\nModel parameters also available as plain CSV – usable outside R\n\nremotes::install_github(\"ptompalski/RSYC\")\n\n\n\n\n\n\n\n\nTask\nFunctions\n\n\n\n\nPredict & build datasets\npredict_rsyc()calibrate_rsyc()build_rsyc_dataset()\n\n\nDiscover models\navailable_rsyc_models()rsyc_species()rsyc_strata()species_codes()\n\n\nSpatial boundaries\nrsyc_boundaries()download_rsyc_boundaries()\n\n\nData\nRSYC_models\n\n\n\nptompalski.github.io/RSYC"
   }
 ]

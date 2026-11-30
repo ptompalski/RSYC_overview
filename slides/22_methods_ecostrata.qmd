@@ -1,31 +1,6 @@
-## Spatial units: eco-stratification
+{{< include /slides/22_methods_spatial_units.qmd >}}
 
-![](images/eco-strata/black_spruce_nested_strata_volume_curves.png){fig-align="center"}
-
-::: notes
-Example for black spruce and total volume, illustrating how the hierarchy works.
-From the ecozone level (e.g., Boreal Plains) down to ecoprovince (Boreal Foothills),
-ecoregion (Western Alberta Upland) and the individual ecodistricts. Curves become
-increasingly spatially specific, and separate more at finer levels. More detailed
-does not automatically mean better.
-:::
-
-## Model library overview
-
-- Forest attribute: AGB, total volume
-
-- Species-specific or multi-species (Generic  →  Conifer / Broadleaf  →  Species)
-
-- Spatial representation: Tile, Ecozone → Ecoprovince → Ecoregion → Ecodistrict
-
-- Model formulation: National, Regional
-
-- Uncertainty
-
-::: notes
-Two response variables; different levels of biological specificity; tiles plus the
-nested ecological hierarchy; national and regional formulations.
-:::
+{{< include /slides/22_methods_model_library.qmd >}}
 
 ## Yield curve catalogue 
 

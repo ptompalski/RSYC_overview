@@ -1,29 +1,4 @@
-## RSYC R package
-
-::: columns
-::: {.column width="55%"}
-- Distributes the full RSYC model catalogue (AGB & volume; tiles & ecological strata)
-- Consistent interface – same call for any species, attribute and spatial level
-- Discover which models are available, predict by age, calibrate with local observations
-- Build curve datasets joined to spatial boundaries (GeoPackage export)
-- Model parameters also available as plain CSV – usable outside R
-
-```r
-remotes::install_github("ptompalski/RSYC")
-```
-:::
-
-::: {.column width="45%" .fn-table}
-| Task | Functions |
-|:--|:--|
-| Predict & build datasets | `predict_rsyc()`<br>`calibrate_rsyc()`<br>`build_rsyc_dataset()` |
-| Discover models | `available_rsyc_models()`<br>`rsyc_species()`<br>`rsyc_strata()`<br>`species_codes()` |
-| Spatial boundaries | `rsyc_boundaries()`<br>`download_rsyc_boundaries()` |
-| Data | `RSYC_models` |
-
-[ptompalski.github.io/RSYC](https://ptompalski.github.io/RSYC)
-:::
-:::
+{{< include /slides/47_rpackage_overview.qmd >}}
 
 ## RSYC R package – examples
 

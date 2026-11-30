@@ -1,38 +1,6 @@
-## Local calibration
+{{< include /slides/45_local_calibration_curves.qmd >}}
 
-::: columns
-::: {.column width="50%"}
-![](images/package/single_observation_calibration.png){fig-alt="A published AGB curve calibrated with one observation." fig-align="center"}
-
-::: {.figure-caption}
-**One observation** – a shrinkage-based level anchor, not a locally learned trajectory.
-:::
-:::
-
-::: {.column width="50%"}
-![](images/package/multiple_observation_calibration.png){fig-alt="A published AGB curve calibrated with five observations." fig-align="center"}
-
-::: {.figure-caption}
-**Several observations** – more evidence for the local level while the age-dependent shape remains fixed.
-:::
-:::
-:::
-
-
-::: notes
-Calibration alters magnitude, not growth shape. A single point informs a cautious BLUP
-adjustment. Several points provide stronger evidence. Neither case estimates a new
-temporal response.
-:::
-
-## Local calibration
-
-<video data-autoplay loop muted playsinline src="images/local-calibration/RSYC_curveAssign_4trajectories_AGB_vs_AGB_RSYC_maps_with_trajectories_animation.mp4" style="display:block; margin:0 auto; width:100%; max-height:720px; object-fit:contain;"></video>
-
-::: notes
-Curves are assigned to each pixel/segment and calibrated with the annual AGB
-observations, producing temporally consistent AGB trajectories.
-:::
+{{< include /slides/45_local_calibration_animation.qmd >}}
 
 ## Local calibration
 

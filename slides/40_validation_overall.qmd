@@ -1,0 +1,30 @@
+## Validation - overall performance
+
+::: columns
+
+::: {.column width="45%"}
+![](images/scatterplots_RSYC.png){fig-align="center"}
+:::
+
+::: {.column width="55%"}
+
+|                 | **AGB**        | **Volume**     |
+|-----------------|---------------:|---------------:|
+| Median R²       | 0.63           | 0.62           |
+| Median RMSE     | 37.1 Mg ha⁻¹   | 67.6 m³ ha⁻¹   |
+| Median bias     | −12.2 Mg ha⁻¹  | −10.7 m³ ha⁻¹  |
+
+
+- **Best species-specific models:** subalpine fir, eastern white-cedar, and trembling aspen; black spruce
+
+- **Weakest models** yellow birch, Sitka spruce, and tamarack
+
+
+:::
+
+:::
+
+::: notes
+Median R² 0.63 (AGB) and 0.62 (volume). Median RMSE ~37 Mg/ha and ~68 m³/ha. Bias
+modest and negative for both. Substantial variation among species.
+:::

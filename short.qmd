@@ -1,43 +1,53 @@
 ---
-title: ""
-author: ""
+title: "Remote Sensing-based Yield Curves (RSYC) for Canada's Forested Ecozones"
+author:
+  - Piotr Tompalski
+  - Txomin Hermosilla
+  - Evan Muise
+  - Sharad K. Baral
+  - Michael A. Wulder
+  - Joanne C. White
+  - Werner A. Kurz
+  - José Riofrío
 format:
-  revealjs:
-    self-contained: true
-    theme: simple
-    embed-resources: true
-    # logo: images\NRCan_CFS_logo_PT_englishOnly_small.png
+  cfs-revealjs:
+    cfs-corporate-signature: images/NRCan_CFS_logo_PT_englishOnly.svg
     footer: "Remote Sensing-based Yield Curves | piotr.tompalski@nrcan-rncan.gc.ca"
-    margin: 0.1
-    slide-number: true
+    slide-number: c/t
     show-slide-number: all
+    embed-resources: true
     scrollable: false
     chalkboard: false
-    revealjs-plugins:
-     - plugin/fullscreen
-    css: assets/style.css
+    css:
+      - assets/style-cfs.css
+      - assets/style-short.css
+    transition: none
+    background-transition: none
 editor: source
+bibliography: references.bib
 fig-dpi: 300
 ---
-{{< include slides/00_title.qmd >}}
 
+{{< include slides/01_intro3.qmd >}}
+{{< include slides/10_aim.qmd >}}
 
+::: {.short-slide-graphic}
+![](images/paper_workflow.png){.nostretch fig-alt="Remote sensing yield curve development workflow and evaluation."}
+:::
 
-<!-- intro - what are yield curves? -->
-{{< include slides/01_intro.qmd >}}
+{{< include slides/22_methods_model_library.qmd >}}
 
+::: {.short-slide-graphic}
+![](images/RSYC_speciesSpecific.png){.nostretch fig-alt="Species-specific aboveground biomass yield curves across Canada."}
+:::
 
-<!-- workflow -->
-{{< include slides/20_methods_workflow.qmd >}}
+{{< include slides/22_methods_spatial_units.qmd >}}
 
-<!-- results -->
-{{< include slides/30_results1.qmd >}}
+{{< include slides/40_validation_overall.qmd >}}
 
-<!-- validatation -->
-{{< include slides/40_evaluation3.qmd >}}
-{{< include slides/40_evaluation6.qmd >}}
+{{< include slides/45_local_calibration_curves.qmd >}}
+{{< include slides/45_local_calibration_animation.qmd >}}
 
-<!-- next steps -->
-{{< include slides/50_nextSteps.qmd >}}
+{{< include slides/47_rpackage_overview.qmd >}}
 
 {{< include slides/88_last.qmd >}}

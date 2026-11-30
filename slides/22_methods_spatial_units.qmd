@@ -1,0 +1,11 @@
+## Spatial units: eco-stratification
+
+![](images/eco-strata/black_spruce_nested_strata_volume_curves.png){fig-align="center"}
+
+::: notes
+Example for black spruce and total volume, illustrating how the hierarchy works.
+From the ecozone level (e.g., Boreal Plains) down to ecoprovince (Boreal Foothills),
+ecoregion (Western Alberta Upland) and the individual ecodistricts. Curves become
+increasingly spatially specific, and separate more at finer levels. More detailed
+does not automatically mean better.
+:::
