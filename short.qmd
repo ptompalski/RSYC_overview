@@ -29,8 +29,8 @@ fig-dpi: 300
 ---
 
 {{< include slides/01_intro3.qmd >}}
-{{< include slides/20_methods_tiling.qmd >}}
 {{< include slides/10_aim.qmd >}}
+{{< include slides/20_methods_tiling.qmd >}}
 
 ::: {.short-slide-graphic}
 ![](images/paper_workflow.png){.nostretch fig-alt="Remote sensing yield curve development workflow and evaluation."}
