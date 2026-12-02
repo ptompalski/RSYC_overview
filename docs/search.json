@@ -397,5 +397,12 @@
     "title": "Remote Sensing-based Yield Curves (RSYC) for Canada’s Forested Ecozones",
     "section": "RSYC R package",
     "text": "RSYC R package\n\n\n\nDistributes the full RSYC model catalogue (AGB & volume; tiles & ecological strata)\nConsistent interface – same call for any species, attribute and spatial level\nDiscover which models are available, predict by age, calibrate with local observations\nBuild curve datasets joined to spatial boundaries (GeoPackage export)\nModel parameters also available as plain CSV – usable outside R\n\nremotes::install_github(\"ptompalski/RSYC\")\n\n\n\n\n\n\n\n\nTask\nFunctions\n\n\n\n\nPredict & build datasets\npredict_rsyc()calibrate_rsyc()build_rsyc_dataset()\n\n\nDiscover models\navailable_rsyc_models()rsyc_species()rsyc_strata()species_codes()\n\n\nSpatial boundaries\nrsyc_boundaries()download_rsyc_boundaries()\n\n\nData\nRSYC_models\n\n\n\nptompalski.github.io/RSYC"
+  },
+  {
+    "objectID": "short.html#tiling-eco-stratification",
+    "href": "short.html#tiling-eco-stratification",
+    "title": "Remote Sensing-based Yield Curves (RSYC) for Canada’s Forested Ecozones",
+    "section": "Tiling & eco-stratification",
+    "text": "Tiling & eco-stratification\n\n\n\n\n\n\n\n\n150 × 150 km tiles – regular, spatially consistent modelling units\n\n\n\n\n\n\n\n\nNested ecological strata – ecozone → ecoprovince → ecoregion → ecodistrict"
   }
 ]

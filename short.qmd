@@ -29,6 +29,7 @@ fig-dpi: 300
 ---
 
 {{< include slides/01_intro3.qmd >}}
+{{< include slides/20_methods_tiling.qmd >}}
 {{< include slides/10_aim.qmd >}}
 
 ::: {.short-slide-graphic}
